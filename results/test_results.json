@@ -1,0 +1,37 @@
+{
+  "student_model": {
+    "2026-03-15T02:25:49": {
+      "model_path": "student_model.pth",
+      "per_class": {
+        "0_bus": {
+          "correct": 92,
+          "total": 100,
+          "accuracy": 0.92
+        },
+        "1_truck": {
+          "correct": 78,
+          "total": 100,
+          "accuracy": 0.78
+        },
+        "2_car": {
+          "correct": 80,
+          "total": 100,
+          "accuracy": 0.8
+        },
+        "3_bike": {
+          "correct": 95,
+          "total": 100,
+          "accuracy": 0.95
+        },
+        "4_none": {
+          "correct": 89,
+          "total": 100,
+          "accuracy": 0.89
+        }
+      },
+      "overall_correct": 434,
+      "overall_total": 500,
+      "overall_accuracy": 0.868
+    }
+  }
+}

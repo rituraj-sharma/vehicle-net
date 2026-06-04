@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model weights & checkpoints
+# *.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+checkpoints/
+
+# Dataset / large data files
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.csv
+
+# Results & outputs
+# results/
+outputs/
+logs/
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
